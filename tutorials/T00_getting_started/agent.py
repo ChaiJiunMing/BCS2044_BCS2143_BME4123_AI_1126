@@ -15,8 +15,11 @@ def reflex_vacuum_agent(location: str, status: str) -> str:
     Returns:
         One of "Suck", "Left" or "Right".
     """
-    # TODO: complete this function using condition-action rules.
-    raise NotImplementedError("Complete reflex_vacuum_agent")
+    if status == "Dirty":
+        return "Suck"
+    if location == "A":
+        return "Right"
+    return "Left"
 
 
 if __name__ == "__main__":
