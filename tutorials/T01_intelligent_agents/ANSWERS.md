@@ -1,7 +1,7 @@
 # T01 · Answers
 
-**Name:**
-**Student ID:**
+**Name:** Chai Jiun Ming
+**Student ID:** Omitted from public practice copy.
 **Course code:** BCS2044
 
 ## Question 1 · PEAS for the smart irrigation controller
@@ -10,7 +10,7 @@
 |---|---|
 | **P**erformance measure | Keep plants healthy and use as little water as possible. |
 | **E**nvironment | Campus garden zones, the plants and soil in each zone, and the outdoor weather. |
-| **A**ctuators | Open a zone valve to start watering and close it to stop watering. |
+| **A**ctuators | Independently controlled water valves for the different garden zones, such as the valve for zone A and the valve for zone B. |
 | **S**ensors | Soil moisture readings for each zone and a weather forecast feed for expected rain. |
 
 ## Question 2 · Environment properties
